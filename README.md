@@ -20,5 +20,3 @@ I used generative AI, including ChatGPT, to help explain machine learning concep
 
 ## Link to the Project Notebooks<br>
 [View the AI_For_Business folder on Google Drive](https://drive.google.com/drive/folders/1bFykWPIGftXAiSU4pFIG4AHgxRn06GmC)<br>
-
-The folder currently contains the review, classification, decision trees, and neural networks projects. The remaining project files are being collected.<br>
